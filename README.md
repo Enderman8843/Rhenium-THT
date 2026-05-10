@@ -1,10 +1,6 @@
 # Rhenium 
-It is a Keyboard that is powered by RP2040 microprocessor that uses a USB-C, this keyboard is using akko v3 pro black switches also this has a layout of a slight variation of ANSI-104 
+It is a Keyboard that is powered by RPI Pico and is uses THT components unlike its SMD Countpart 
 
-
-Demo : https://drive.google.com/file/d/1mEruNO0NkJvDSLDQcf2VO9Js_aKwS2UY/view?usp=sharing
-# Photos
-<img width="4096" height="3072" alt="image" src="https://github.com/user-attachments/assets/250fdf58-ebd3-413c-8a87-c5b559079aee" />
 
 
 
@@ -49,39 +45,18 @@ Before that make sure the assemeble the keyboard and connect it via the usb-c , 
 
 | PCB  | Schematics /Wiring |
 |-------------|----------------|
-| <img width="1420" height="555" alt="image" src="https://github.com/user-attachments/assets/6aa9dcc3-1474-4de8-a703-1d9242734357" /> | <img width="1175" height="900" alt="image" src="https://github.com/user-attachments/assets/e649c748-73fc-498d-9b36-18d09823a3df" />|
+| <img width="1260" height="482" alt="image" src="https://github.com/user-attachments/assets/f3f09c2e-55b3-4dac-a526-1d54f86ba504" />
+ | |
 | 3D view |
 |-------------------|
-|<img width="1171" height="592" alt="image" src="https://github.com/user-attachments/assets/77b6122b-f213-4de6-9a9f-078f95720aaf" />|<img width="1304" height="585" alt="image" src="https://github.com/user-attachments/assets/7376ee5c-4751-4ebb-b49a-381bdcb0a255" />|
+|<img width="1535" height="622" alt="image" src="https://github.com/user-attachments/assets/f504f816-f961-493f-a00f-703ef784aa48" />
+|
 
 
 
 
-## JLCPCB ORDER 
-<img width="1919" height="885" alt="image" src="https://github.com/user-attachments/assets/50147309-e404-436d-8b59-fd1b0673f82e" />
-
-
-## Shipment Option 
-<img width="1833" height="726" alt="image" src="https://github.com/user-attachments/assets/13bec65b-151d-4a31-bc83-f41675e33308" />
 
 
 
-See I did not find gdsr option so I chose UPS world wide express shipment
 
-
-## BOM
-| Item | Description | Quantity | Unit Price ($) | Total Price ($) | URL |
-|------|------------|----------|----------------|-----------------|-----|
-| PCB (V1 and V2 , PICO) | JLCPCB | 1 | 113.66 | 113.66 | https://jlcpcb.com |
-| Pinecil V2 | Solder Iron | 1 | OWNED | 0.00 | OWNED |
-| Diodes | Diodes | 75 | 0.01 | 1 | Owned |
-| Case | Print Legion Shipment | 1 | 6.00 | 6.00 | https://hackclub.com |
-| Akko Switches | Switch Set (45) | 2 | 14.00 | 28.00 | https://stackskb.com/store/akko-v3-cream-black-pro-switch-pack-of-45/ |
-| Keycaps | MDA Profile Keycaps | 1 | 16.69 | 16.69 | https://stackskb.com/store/stackspbt-lavender-mda-profile-keycaps-131-key/ |
-| OLED Display | 0.91" OLED Display | 1 | 2.23 | 2.23 | https://robu.in/product/blue-oled-display-module/ |
-| Vertical Rotary Encoder | Rotary Encoder | 1 | 2.00 | 2.00 | https://www.amazon.in/dp/B0888RWNM1 |
-| Rotary Cap | Knob Cap | 1 | 0.40 | 0.40 | https://robu.in/product/potentiometer-knob-rotary-switch-cap-black-color-pack-of-5-pcs/ |
-| M2 Screw + Hex + Washer | Misc Hardware | 6 | 0.80 | 0.80 | https://onlyscrews.in/products/m2-nut-ss-304 |
-| Soldering Essentials | Solder+Flux+TipCleaner | 1 | 4.54 | 4.54 | https://robocraze.com/products/7cmx5-5cm-soldering-cleaning-sponge-for-soldering-irons-work-stands?variant=47303371227360 , https://robu.in/product/solder-wire-0-8mm50g/ , https://robu.in/product/noel-flux-soldering-paste-10g/ |
-| **TOTAL** |  |  |  | **175 $** |  |
 
