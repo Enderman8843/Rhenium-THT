@@ -43,15 +43,14 @@ Before that make sure the assemeble the keyboard and connect it via the usb-c , 
 
 ## PCB Layout and Render
 
-| PCB  | Schematics /Wiring |
-|-------------|----------------|
-| <img width="1260" height="482" alt="image" src="https://github.com/user-attachments/assets/f3f09c2e-55b3-4dac-a526-1d54f86ba504" />
- | |
-| 3D view |
-|-------------------|
-|<img width="1535" height="622" alt="image" src="https://github.com/user-attachments/assets/f504f816-f961-493f-a00f-703ef784aa48" />
+| PCB | Schematics / Wiring |
+|---|---|
+| <img width="1260" height="482" alt="PCB Layout" src="https://github.com/user-attachments/assets/f3f09c2e-55b3-4dac-a526-1d54f86ba504" /> |  <img width="1343" height="857" alt="image" src="https://github.com/user-attachments/assets/363bb314-3b2c-46aa-b932-3fd365e3b07f" />
 |
 
+| 3D View |
+|---|
+| <img width="1535" height="622" alt="3D View" src="https://github.com/user-attachments/assets/f504f816-f961-493f-a00f-703ef784aa48" /> |
 
 
 
