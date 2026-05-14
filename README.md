@@ -1,5 +1,5 @@
 # Rhenium 
-It is a Keyboard that is powered by RPI Pico and is uses THT components unlike its SMD Countpart 
+It is a Keyboard that is powered by RPI Pico and  uses THT components unlike its SMD Countpart 
 
 
 
